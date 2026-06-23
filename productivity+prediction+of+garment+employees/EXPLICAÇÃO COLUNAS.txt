@@ -1,0 +1,14 @@
+departamento - setor
+team - número da equipe
+targeted_productivity - produtividade esperada
+actual_productivity - produtividade real (rótulo)
+smv - tempo padrão para produzir uma peça
+over_time - tempo extra trabalhado
+idle_time - tempo parado
+idle_men - número de trabalhadores ociosos
+no_of_workers - número de trabalhadores
+wip - trabalho em andamento
+incentive - bônus pago
+no_of_style_change - número de mudanças no estilo de produção
+
+gráfico PCA  e gráfico da matriz correlação 
